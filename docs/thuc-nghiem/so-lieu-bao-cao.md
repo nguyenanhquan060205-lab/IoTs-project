@@ -82,7 +82,7 @@ Tỉ số ước lượng / mức chuẩn tỉ lệ thuận với độ ẩm, n�
 | Đèn đỏ | Độ ẩm < 35% hoặc > 80%, EC > 1800 hoặc < 300 µS/cm, pH < 5.5 | Không ghi |
 | Đèn vàng | Không đỏ, và độ ẩm < 50% hoặc > 70%, hoặc có chất N, P, K thấp hơn mức chuẩn | Không ghi |
 | Đèn xanh | Không đỏ, không vàng | Không ghi |
-| Còi | Kêu 3 tiếng khi độ ẩm vừa xuống dưới 35% hoặc lên trên 80%, phải về lại 38 – 77% mới hết báo, phát bằng PWM 2.7 kHz | Không ghi |
+| Còi | Còi chủ động ở GPIO25, bật mức cao. Kêu 3 tiếng khi độ ẩm vừa xuống dưới 35% hoặc lên trên 80%, vẫn ở ngoài thì khoảng 30 giây kêu lại 3 tiếng, phải về lại 38 – 77% mới hết báo | Không ghi |
 | Bảng 3.6, trường mới | `npk_normal` (mức N, P, K chuẩn của loại đất), `npk_level` (`low / normal / high` cho từng chất). Xóa dòng `actuators` | Thiếu 2 trường, còn `actuators` |
 
 ### Phụ lục, bảng nghiệm thu

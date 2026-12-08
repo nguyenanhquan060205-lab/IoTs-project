@@ -120,7 +120,7 @@ def hinh_3_1():
     for i, (title, line) in enumerate([
         ("OLED SSD1306", "I2C: GPIO21 / GPIO22"),
         ("LED đỏ / vàng / xanh", "GPIO32 / GPIO19 / GPIO33"),
-        ("Còi", "GPIO25, phát bằng PWM"),
+        ("Còi", "GPIO25, còi chủ động"),
         ("Bộ nhớ NVS", "loại đất, mốc khô / ướt"),
     ]):
         y = 590 + i * 84
@@ -144,7 +144,7 @@ def hinh_3_3():
 
     setup = [
         ("Cấp nguồn, chạy setup()", 56, True),
-        ("Khởi tạo Serial, chân LED, còi PWM", 60, False),
+        ("Khởi tạo Serial, chân LED, chân còi", 60, False),
         ("Đọc NVS: loại đất, mốc khô / ướt", 60, False),
         ("Khởi động OLED|(không thấy thì bỏ qua)", 70, False),
         ("Kết nối WiFi (WiFiMulti)|thử tối đa 2 lần, khoảng 25 giây", 70, False),
@@ -201,7 +201,7 @@ def hinh_3_3():
     s.box(450, y + 122, 380, 70, None, ["Gửi telemetry, thêm timestamp", "nếu đã có giờ NTP"], align="center", size=15)
     s.path([(770, y + 46), (870, y + 46), (870, y + 240), (832, y + 240)], "Không", (790, y + 38))
     s.path([(640, y + 192), (640, y + 210)])
-    s.box(450, y + 212, 380, 60, None, ["Còi 3 tiếng nếu độ ẩm vừa ra", "ngoài khoảng 35 – 80%"], align="center", size=15)
+    s.box(450, y + 212, 380, 60, None, ["Còi 3 tiếng khi độ ẩm ra ngoài", "35 – 80%, 30 giây nhắc lại"], align="center", size=15)
     s.path([(640, y + 272), (640, y + 300), (430, y + 300), (430, 520)], head=False)
     return s, "Hình 3.3: Lưu đồ khởi động và vòng lặp của firmware"
 
