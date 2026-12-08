@@ -1,0 +1,79 @@
+# 2026-12-04 | Dò lỗi đầu dò độ ẩm sau khi lắp còi | cổng COM7 | không đặt lại trạm trừ bước 4 (nhóm rút/cắm lại USB)
+# Mốc hiệu chuẩn trên trạm: khô 2033, ướt 3000 (mặc định). Nhóm làm từng bước bằng tay, Claude đọc Serial sau mỗi bước.
+
+## Bước 1: đầu dò cắm trong đất ẩm
+2026-12-04 18:49:40.136 [SENSOR] Dat: DAT VUON | ADC: 2015 (+-4.9) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 65/33/90: THAP) | pH: 7.1
+2026-12-04 18:49:44.135 [SENSOR] Dat: DAT VUON | ADC: 2017 (+-5.8) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 65/33/90: THAP) | pH: 7.1
+2026-12-04 18:49:48.135 [SENSOR] Dat: DAT VUON | ADC: 2018 (+-3.8) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 65/33/90: THAP) | pH: 7.1
+2026-12-04 18:49:52.135 [SENSOR] Dat: DAT VUON | ADC: 2019 (+-2.3) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 65/33/90: THAP) | pH: 7.1
+2026-12-04 18:49:56.135 [SENSOR] Dat: DAT VUON | ADC: 2019 (+-6.6) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 65/33/90: THAP) | pH: 7.1
+2026-12-04 18:49:56.149 [CANH BAO] Dat van qua kho (0.0%) -> coi nhac lai 3 tieng
+2026-12-04 18:50:00.134 [SENSOR] Dat: DAT VUON | ADC: 2019 (+-4.2) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 65/33/90: THAP) | pH: 7.1
+2026-12-04 18:50:04.135 [SENSOR] Dat: DAT VUON | ADC: 2020 (+-3.3) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 65/33/90: THAP) | pH: 7.1
+2026-12-04 18:50:08.135 [SENSOR] Dat: DAT VUON | ADC: 2018 (+-4.3) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 65/33/90: THAP) | pH: 7.1
+2026-12-04 18:50:12.134 [SENSOR] Dat: DAT VUON | ADC: 2018 (+-3.1) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 65/33/90: THAP) | pH: 7.1
+2026-12-04 18:50:16.134 [SENSOR] Dat: DAT VUON | ADC: 2020 (+-4.9) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 65/33/90: THAP) | pH: 7.1
+
+## Bước 2: chập 2 càng đầu dò bằng vật kim loại
+2026-12-04 18:53:04.127 [SENSOR] Dat: DAT VUON | ADC: 1797 (+-4.6) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 65/33/90: THAP) | pH: 7.1
+2026-12-04 18:53:08.126 [SENSOR] Dat: DAT VUON | ADC: 1792 (+-5.6) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 65/33/90: THAP) | pH: 7.1
+2026-12-04 18:53:08.140 [CANH BAO] Dat van qua kho (0.0%) -> coi nhac lai 3 tieng
+2026-12-04 18:53:12.125 [SENSOR] Dat: DAT VUON | ADC: 1787 (+-4.3) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 65/33/90: THAP) | pH: 7.1
+
+## Bước 3: rút dây AO, nối hàng D34 thẳng xuống GND (rút rồi cắm lại USB)
+2026-12-04 18:55:16.562 [SENSOR] Dat: DAT VUON | ADC:    0 (+-0.0) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 65/33/90: THAP) | pH: 7.1
+2026-12-04 18:55:20.561 [SENSOR] Dat: DAT VUON | ADC:    0 (+-0.0) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 65/33/90: THAP) | pH: 7.1
+2026-12-04 18:55:24.562 [SENSOR] Dat: DAT VUON | ADC:   34 (+-72.7) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 65/33/90: THAP) | pH: 7.1
+
+## Bước 4: thay dây AO mới, chập 2 càng đầu dò (rút rồi cắm lại USB; dòng đầu bị rác do cổng Serial vừa mở lại)
+2026-12-04 18:58:27.840 pic: soil_station/1/tele ADC: 18[SENSOR] Dat: DAT VUON | ADC: 18[SENSOR] Dat: DAT VUON | ADC: 18[SENSOR] Dat: DAT VUON | ADC: 18[SENSOR] Dat: DAT VUON | ADC: 18[SENSOR] Dat: DAT VUON | ADC: 18[SENSOR] Dat: DAT VUON | ADC: 18[SENSOR] Dat: DAT VUON | ADC: 18[SENSOR] Dat: DAT VUON | ADC: 18[SENSOR] Dat: DAT VUON | ADC: 18[SENSOR] Dat: DAT VUON | ADC: 18[SENSOR] Dat: DAT VUON | ADC: 18[SENSOR] Dat: DAT VUON | ADC: 18[SENSOR] Dat: DAT VUON | ADC: 18[SENSOR] Dat: DAT VUON | ADC: 18[SENSOR] Dat: DAT VUON | ADC: 18[SENSOR] Dat: DAT VUON | ADC: 18[SENSOR] Dat: DAT VUON | ADC: 18[SENSOR] Dat: DAT VUON | ADC: 18[SENSOR] Dat: DAT VUON | ADC: 18[SENSOR] Dat: DAT VUON | ADC: 18[SENSOR] Dat: DAT VUON | ADC: 18[SENSOR] Dat: DAT VUON | ADC: 18[SENSOR] Dat: DAT VUON | ADC: 18[SENSOR] Dat: DAT VUON | ADC: 18[SENSOR] Dat: DAT VUON | ADC: 18[SENSOR] Dat: DAT VUON | ADC: 18[SENSOR] Dat: DAT VUON | ADC: 18[SENSOR] Dat: DAT VUON | ADC: 18[SENSOR] Dat: DAT VUON | ADC: 18[SENSOR] Dat: DAT VUON | ADC: 18[SENSOR] Dat: DAT VUON | ADC: 18[SENSOR] Dat: DAT VUON | ADC: 18[SENSOR] Dat: DAT VUON | ADC: 18[SENSOR] Dat: DAT VUON | ADC: 18[SENSOR] Dat: DAT VUON | ADC: 18[SENSOR] Dat: DAT VU.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 65/33/90: THAP) | pH: 7.1
+2026-12-04 18:58:31.840 [SENSOR] Dat: DAT VUON | ADC: 1871 (+-3.5) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 65/33/90: THAP) | pH: 7.1
+2026-12-04 18:58:35.840 [SENSOR] Dat: DAT VUON | ADC: 1863 (+-5.1) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 65/33/90: THAP) | pH: 7.1
+2026-12-04 18:58:35.854 [CANH BAO] Dat van qua kho (0.0%) -> coi nhac lai 3 tieng
+2026-12-04 18:58:39.839 [SENSOR] Dat: DAT VUON | ADC: 1865 (+-3.9) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 65/33/90: THAP) | pH: 7.1
+
+## Bước 5: rút 2 dây đầu dò khỏi mạch LM393, chập thẳng 2 chân đầu dò trên mạch (đèn DO đổi)
+2026-12-04 19:00:15.835 [SENSOR] Dat: DAT VUON | ADC: 2987 (+-3.5) | Am:  98.7% | EC:  1332 | N: 106.5 | P: 53.3 | K: 146.5 (chuan 65/33/90: CAO) | pH: 5.9
+2026-12-04 19:00:19.835 [SENSOR] Dat: DAT VUON | ADC: 2991 (+-2.8) | Am:  99.1% | EC:  1337 | N: 107.0 | P: 53.5 | K: 147.1 (chuan 65/33/90: CAO) | pH: 5.9
+2026-12-04 19:00:23.836 [SENSOR] Dat: DAT VUON | ADC: 2990 (+-9.4) | Am:  99.0% | EC:  1336 | N: 106.9 | P: 53.4 | K: 147.0 (chuan 65/33/90: CAO) | pH: 5.9
+
+# Kết luận: bước 3 cho ADC 0 (chân D34 và hàng breadboard tốt), bước 5 cho ADC khoảng 2990 (mạch LM393 và dây AO tốt).
+# Bước 1, 2, 4 ADC chỉ 1790 - 2020 dù chập 2 càng: hỏng ở đầu dò hoặc 2 dây nối đầu dò với mạch LM393.
+
+# 19:11, sau khi nhóm thay 2 dây đầu dò
+
+## Bước 6: đặt lại trạm, đầu dò cắm trong đất (từ 19:12:02 nhóm chập 2 càng, ADC lên khoảng 2 840)
+2026-12-04 19:11:36.444 Loai dat dang do: DAT VUON | Hieu chuan ADC: kho=2033, uot=3000 (mac dinh)
+2026-12-04 19:11:46.892 [SENSOR] Dat: DAT VUON | ADC: 1791 (+-3.9) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 65/33/90: THAP) | pH: 7.1
+2026-12-04 19:11:46.906 [CANH BAO] Dat qua kho (0.0%) -> coi bao 3 tieng
+2026-12-04 19:11:50.889 [SENSOR] Dat: DAT VUON | ADC: 1792 (+-5.0) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 65/33/90: THAP) | pH: 7.1
+2026-12-04 19:11:54.889 [SENSOR] Dat: DAT VUON | ADC: 1791 (+-4.2) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 65/33/90: THAP) | pH: 7.1
+2026-12-04 19:11:58.888 [SENSOR] Dat: DAT VUON | ADC: 1792 (+-4.2) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 65/33/90: THAP) | pH: 7.1
+2026-12-04 19:12:02.889 [SENSOR] Dat: DAT VUON | ADC: 2838 (+-8.6) | Am:  83.2% | EC:  1124 | N: 89.9 | P: 45.0 | K: 123.6 (chuan 65/33/90: CAO) | pH: 6.1
+2026-12-04 19:12:06.889 [SENSOR] Dat: DAT VUON | ADC: 2841 (+-4.3) | Am:  83.6% | EC:  1128 | N: 90.2 | P: 45.1 | K: 124.1 (chuan 65/33/90: CAO) | pH: 6.1
+
+## Bước 7: đầu dò ngập trong cốc nước máy, không chạm tay
+2026-12-04 19:13:02.889 [SENSOR] Dat: DAT VUON | ADC: 1758 (+-4.2) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 65/33/90: THAP) | pH: 7.1
+2026-12-04 19:13:06.887 [SENSOR] Dat: DAT VUON | ADC: 1764 (+-5.0) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 65/33/90: THAP) | pH: 7.1
+2026-12-04 19:13:10.886 [SENSOR] Dat: DAT VUON | ADC: 1763 (+-3.1) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 65/33/90: THAP) | pH: 7.1
+
+# Kết luận: sau khi thay dây, chập 2 càng thì ADC nhảy (đầu dò đã thông), nhưng trong đất và trong nước máy
+# ADC vẫn bằng lúc để hở (khoảng 1 760 - 1 790). Bề mặt 2 càng không tiếp xúc điện với nước: càng bị gỉ hoặc bị phủ lớp cách điện.
+
+## Bước 8 (20:02): nhóm thay đầu dò mới, đặt lại trạm. Mốc vẫn 2033 / 3000 (mặc định)
+2026-12-04 20:02:41.625 Loai dat dang do: DAT VUON | Hieu chuan ADC: kho=2033, uot=3000 (mac dinh)
+2026-12-04 20:02:54.279 [SENSOR] Dat: DAT VUON | ADC: 1813 (+-63.6) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 65/33/90: THAP) | pH: 7.1
+2026-12-04 20:02:58.276 [SENSOR] Dat: DAT VUON | ADC: 1848 (+-6.0) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 65/33/90: THAP) | pH: 7.1
+2026-12-04 20:03:02.275 [SENSOR] Dat: DAT VUON | ADC: 1790 (+-4.8) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 65/33/90: THAP) | pH: 7.1
+2026-12-04 20:03:06.275 [SENSOR] Dat: DAT VUON | ADC: 1840 (+-5.7) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 65/33/90: THAP) | pH: 7.1
+2026-12-04 20:03:10.275 [SENSOR] Dat: DAT VUON | ADC: 2017 (+-13.8) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 65/33/90: THAP) | pH: 7.1
+
+# Đầu dò mới vẫn chỉ 1 790 - 2 020. Hai đầu dò khác nhau cho cùng kết quả, và khoảng hẹp này đã có từ 2026-11-26
+# (ngoài không khí khoảng 1 870, trong đất khoảng 2 130 - 2 180, nước 2 057): nghi mạch LM393 hoặc chỗ cắm dây đầu dò hơn là đầu dò.
+
+## Bước 9 (20:07): đầu dò mới ngập trong cốc nước máy, không chạm tay
+2026-12-04 20:07:54.262 [SENSOR] Dat: DAT VUON | ADC: 1839 (+-4.1) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 65/33/90: THAP) | pH: 7.1
+2026-12-04 20:07:58.262 [SENSOR] Dat: DAT VUON | ADC: 1835 (+-3.2) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 65/33/90: THAP) | pH: 7.1
+
+# Đầu dò mới trong nước máy cho ADC khoảng 1 837, bằng lúc để hở. Chỉ chập kim loại (gần 0 ohm) mới làm AO đổi,
+# nước và đất (vài kilo-ohm) không làm đổi. Hai đầu dò khác nhau cho cùng kết quả: mạch LM393 hỏng hoặc sai linh kiện. Cần thay mạch hoặc thay cảm biến.

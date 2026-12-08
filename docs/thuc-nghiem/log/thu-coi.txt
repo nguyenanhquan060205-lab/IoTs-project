@@ -1,0 +1,78 @@
+# 2026-12-04 18:45:58 | thử còi GPIO25 | cổng COM7 | đặt lại trạm qua chân EN
+2026-12-04 18:45:59.080 ets Jul 29 2019 12:21:46
+2026-12-04 18:45:59.080 
+2026-12-04 18:45:59.085 rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+2026-12-04 18:45:59.088 configsip: 0, SPIWP:0xee
+2026-12-04 18:45:59.094 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+2026-12-04 18:45:59.097 mode:DIO, clock div:2
+2026-12-04 18:45:59.099 load:0x3fff0030,len:4640
+2026-12-04 18:45:59.102 load:0x40078000,len:15632
+2026-12-04 18:45:59.102 load:0x40080400,len:3164
+2026-12-04 18:45:59.104 entry 0x4008059c
+2026-12-04 18:46:00.045 
+2026-12-04 18:46:00.048 ==============================================
+2026-12-04 18:46:00.050   HE THONG DINH DUONG DAT IOT (ESP32)
+2026-12-04 18:46:00.054 ==============================================
+2026-12-04 18:46:00.063 Loai dat dang do: DAT VUON | Hieu chuan ADC: kho=2033, uot=3000 (mac dinh)
+2026-12-04 18:46:01.592 Dang khoi dong WiFi Multi...
+2026-12-04 18:46:10.151 Dang ket noi WiFi "<wifi>" (hoac "Wokwi-GUEST" khi mo phong)
+2026-12-04 18:46:10.151 ✅ WiFi da ket noi!
+2026-12-04 18:46:10.154    SSID: <wifi>
+2026-12-04 18:46:10.157    Dia chi IP: <ip>
+2026-12-04 18:46:12.040 Dang ket noi MQTT y0601019.ala.asia-southeast1.emqxsl.com:8883 (TLS)... Thanh cong! (1881 ms, heap trong 166728 byte)
+2026-12-04 18:46:12.042 Da dang ky lang nghe: soil_station/1/command
+2026-12-04 18:46:12.147 [SENSOR] Dat: DAT VUON | ADC: 1876 (+-4.6) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 65/33/90: THAP) | pH: 7.1
+2026-12-04 18:46:12.157 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+2026-12-04 18:46:12.161 [CANH BAO] Dat qua kho (0.0%) -> coi bao 3 tieng
+2026-12-04 18:46:16.145 [SENSOR] Dat: DAT VUON | ADC: 1880 (+-3.7) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 65/33/90: THAP) | pH: 7.1
+2026-12-04 18:46:16.154 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+2026-12-04 18:46:20.145 [SENSOR] Dat: DAT VUON | ADC: 1864 (+-3.4) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 65/33/90: THAP) | pH: 7.1
+2026-12-04 18:46:20.154 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+2026-12-04 18:46:24.144 [SENSOR] Dat: DAT VUON | ADC: 1873 (+-2.0) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 65/33/90: THAP) | pH: 7.1
+2026-12-04 18:46:24.153 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+2026-12-04 18:46:28.144 [SENSOR] Dat: DAT VUON | ADC: 1879 (+-3.2) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 65/33/90: THAP) | pH: 7.1
+2026-12-04 18:46:28.154 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+2026-12-04 18:46:29.672 [NTP] Da co gio sau 19517 ms ke tu khi co WiFi: 2026-12-04 18:46:29 (ICT)
+2026-12-04 18:46:32.144 [SENSOR] Dat: DAT VUON | ADC: 1880 (+-4.4) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 65/33/90: THAP) | pH: 7.1
+2026-12-04 18:46:32.153 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+2026-12-04 18:46:36.145 [SENSOR] Dat: DAT VUON | ADC: 1881 (+-5.4) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 65/33/90: THAP) | pH: 7.1
+2026-12-04 18:46:36.154 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+2026-12-04 18:46:40.144 [SENSOR] Dat: DAT VUON | ADC: 1883 (+-3.8) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 65/33/90: THAP) | pH: 7.1
+2026-12-04 18:46:40.153 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+2026-12-04 18:46:44.144 [SENSOR] Dat: DAT VUON | ADC: 1871 (+-5.6) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 65/33/90: THAP) | pH: 7.1
+2026-12-04 18:46:44.153 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+2026-12-04 18:46:44.158 [CANH BAO] Dat van qua kho (0.0%) -> coi nhac lai 3 tieng
+2026-12-04 18:46:48.143 [SENSOR] Dat: DAT VUON | ADC: 1886 (+-3.7) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 65/33/90: THAP) | pH: 7.1
+2026-12-04 18:46:48.152 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+2026-12-04 18:46:52.143 [SENSOR] Dat: DAT VUON | ADC: 1892 (+-2.8) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 65/33/90: THAP) | pH: 7.1
+2026-12-04 18:46:52.153 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+2026-12-04 18:46:56.143 [SENSOR] Dat: DAT VUON | ADC: 1892 (+-3.8) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 65/33/90: THAP) | pH: 7.1
+2026-12-04 18:46:56.153 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+2026-12-04 18:47:00.143 [SENSOR] Dat: DAT VUON | ADC: 1901 (+-2.9) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 65/33/90: THAP) | pH: 7.1
+2026-12-04 18:47:00.152 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+2026-12-04 18:47:04.143 [SENSOR] Dat: DAT VUON | ADC: 1902 (+-4.4) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 65/33/90: THAP) | pH: 7.1
+2026-12-04 18:47:04.152 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+2026-12-04 18:47:08.143 [SENSOR] Dat: DAT VUON | ADC: 1893 (+-4.4) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 65/33/90: THAP) | pH: 7.1
+2026-12-04 18:47:08.152 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+2026-12-04 18:47:12.142 [SENSOR] Dat: DAT VUON | ADC: 1889 (+-5.5) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 65/33/90: THAP) | pH: 7.1
+2026-12-04 18:47:12.152 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+2026-12-04 18:47:16.142 [SENSOR] Dat: DAT VUON | ADC: 1890 (+-4.3) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 65/33/90: THAP) | pH: 7.1
+2026-12-04 18:47:16.153 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+2026-12-04 18:47:16.158 [CANH BAO] Dat van qua kho (0.0%) -> coi nhac lai 3 tieng
+2026-12-04 18:47:20.142 [SENSOR] Dat: DAT VUON | ADC: 1888 (+-3.6) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 65/33/90: THAP) | pH: 7.1
+2026-12-04 18:47:20.151 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+2026-12-04 18:47:24.142 [SENSOR] Dat: DAT VUON | ADC: 1887 (+-2.0) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 65/33/90: THAP) | pH: 7.1
+2026-12-04 18:47:24.151 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+2026-12-04 18:47:28.142 [SENSOR] Dat: DAT VUON | ADC: 1887 (+-2.3) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 65/33/90: THAP) | pH: 7.1
+2026-12-04 18:47:28.151 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+2026-12-04 18:47:32.142 [SENSOR] Dat: DAT VUON | ADC: 1885 (+-4.0) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 65/33/90: THAP) | pH: 7.1
+2026-12-04 18:47:32.151 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+2026-12-04 18:47:36.142 [SENSOR] Dat: DAT VUON | ADC: 1887 (+-2.9) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 65/33/90: THAP) | pH: 7.1
+2026-12-04 18:47:36.151 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+2026-12-04 18:47:40.142 [SENSOR] Dat: DAT VUON | ADC: 1887 (+-7.4) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 65/33/90: THAP) | pH: 7.1
+2026-12-04 18:47:40.151 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+2026-12-04 18:47:44.142 [SENSOR] Dat: DAT VUON | ADC: 1890 (+-3.9) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 65/33/90: THAP) | pH: 7.1
+2026-12-04 18:47:44.151 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+2026-12-04 18:47:48.141 [SENSOR] Dat: DAT VUON | ADC: 1894 (+-4.2) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 65/33/90: THAP) | pH: 7.1
+2026-12-04 18:47:48.150 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+2026-12-04 18:47:48.156 [CANH BAO] Dat van qua kho (0.0%) -> coi nhac lai 3 tieng
