@@ -49,7 +49,7 @@ const char* TOPIC_STATUS    = "soil_station/1/status";
 
 // 3. Định nghĩa chân GPIO phần cứng (Đảm bảo an toàn, không xung đột WiFi)
 #define PIN_WATER_SENSOR  34   // Chân ADC1 (GPIO34) đọc cảm biến độ ẩm/nước (Cấp nguồn 3.3V!)
-#define PIN_BUZZER        25   // Còi cảnh báo (chủ động hay thụ động đều kêu vì được phát bằng PWM)
+#define PIN_BUZZER        25   // Còi cảnh báo: chân dài (+) vào đây, chân ngắn (-) xuống GND
 #define PIN_LED_ALERT     32   // LED đỏ (Báo động nguy hiểm: Khô cằn / Ngập úng / Chua phèn / Mặn)
 #define PIN_LED_WARNING   19   // LED vàng (Cảnh báo nhẹ / Cần theo dõi)
 #define PIN_LED_NORMAL    33   // LED xanh (Đất màu mỡ, dinh dưỡng & độ ẩm chuẩn)
@@ -69,13 +69,18 @@ int adcWet = DEFAULT_ADC_WET;
 bool dryCalibrated = false;
 bool wetCalibrated = false;
 
-// 5. Còi: kêu vài tiếng ngắn khi đất vừa chuyển sang quá khô hoặc ngập úng
-const uint32_t BUZZER_FREQ = 2700;  // Hz, gần tần số cộng hưởng của đa số còi nhỏ
-const uint8_t BUZZER_CHANNEL = 0;   // Kênh LEDC, chỉ cần cho Arduino-ESP32 bản 2.x
+// 5. Còi: kêu 3 tiếng khi đất vừa chuyển sang quá khô hoặc ngập úng, còn ở đó thì khoảng 30 giây kêu lại
+// Còi chủ động (đáy kín nhựa đen, 2 chân dài ngắn khác nhau) tự kêu khi được cấp điện: chỉ cần bật/tắt chân,
+// kêu to và rõ nhất. Còi thụ động (đáy hở thấy mạch xanh) cần sóng vuông: đổi thành 0 và mắc thêm điện trở 100Ω
+#define BUZZER_ACTIVE 1
+const uint32_t BUZZER_FREQ = 2700;  // Hz, chỉ dùng cho còi thụ động, gần tần số cộng hưởng của đa số còi nhỏ
+const uint8_t BUZZER_CHANNEL = 0;   // Kênh LEDC, chỉ cần cho còi thụ động trên Arduino-ESP32 bản 2.x
 const float DRY_ALARM = 35.0f;      // Dưới ngưỡng này là quá khô (trùng đèn đỏ)
 const float WET_ALARM = 80.0f;      // Trên ngưỡng này là ngập úng (trùng đèn đỏ)
 const float ALARM_HYSTERESIS = 3.0f; // Phải về trong khoảng 38 - 77% mới hết báo, tránh kêu liên tục quanh ngưỡng
+const unsigned long ALARM_REPEAT_INTERVAL = 30000;  // Đất vẫn quá khô hoặc ngập úng thì khoảng 30 giây kêu lại
 bool moistureAlarm = false;
+unsigned long lastAlarmBeep = 0;
 
 WiFiClientSecure secureClient;
 WiFiClient plainClient;  // Chỉ dùng khi chạy mô phỏng trên Wokwi
@@ -119,10 +124,13 @@ double round1(float value) {
 }
 
 // -------------------------------------------------------------
-// Còi phát bằng PWM (LEDC): còi thụ động cần sóng vuông để kêu, còi chủ động cũng kêu được với sóng này
+// Còi chủ động: bật/tắt chân GPIO (sóng PWM sẽ bật tắt mạch dao động bên trong còi, tiếng nhỏ và rè).
+// Còi thụ động: phát sóng vuông bằng PWM (LEDC) ở tần số `freq`
 // -------------------------------------------------------------
 void buzzerTone(uint32_t freq) {
-#if ESP_ARDUINO_VERSION_MAJOR >= 3
+#if BUZZER_ACTIVE
+    digitalWrite(PIN_BUZZER, freq > 0 ? HIGH : LOW);
+#elif ESP_ARDUINO_VERSION_MAJOR >= 3
     ledcWriteTone(PIN_BUZZER, freq);
 #else
     ledcWriteTone(BUZZER_CHANNEL, freq);
@@ -130,7 +138,9 @@ void buzzerTone(uint32_t freq) {
 }
 
 void setupBuzzer() {
-#if ESP_ARDUINO_VERSION_MAJOR >= 3
+#if BUZZER_ACTIVE
+    pinMode(PIN_BUZZER, OUTPUT);
+#elif ESP_ARDUINO_VERSION_MAJOR >= 3
     ledcAttach(PIN_BUZZER, BUZZER_FREQ, 10);
 #else
     ledcSetup(BUZZER_CHANNEL, BUZZER_FREQ, 10);
@@ -553,18 +563,26 @@ void loop() {
             }
         }
 
-        // 6. Còi kêu 3 tiếng khi đất VỪA chuyển sang quá khô hoặc ngập úng (để sau khi gửi MQTT cho số liệu đi đúng giờ).
-        // Hết báo khi độ ẩm về hẳn khoảng 38 - 77%, nên độ ẩm dao động quanh ngưỡng không làm còi kêu liên tục
+        // 6. Còi kêu 3 tiếng khi đất VỪA chuyển sang quá khô hoặc ngập úng, còn ở đó thì khoảng 30 giây kêu lại 3 tiếng
+        // (để sau khi gửi MQTT cho số liệu đi đúng giờ). Vòng đo chạy theo nhịp 4 giây nên thực tế kêu lại sau khoảng 32 giây.
+        // Hết báo khi độ ẩm về hẳn khoảng 38 - 77%, nên độ ẩm dao động quanh ngưỡng không làm còi kêu liên tục.
+        // Trong vùng trễ (35 - 38% hoặc 77 - 80%) vẫn đang báo nhưng không kêu lại vì không còn vượt ngưỡng
         bool moistureExtreme = soil.moisture < DRY_ALARM || soil.moisture > WET_ALARM;
         bool moistureBackToNormal = soil.moisture >= DRY_ALARM + ALARM_HYSTERESIS &&
                                     soil.moisture <= WET_ALARM - ALARM_HYSTERESIS;
+        const char* problem = soil.moisture < DRY_ALARM ? "qua kho" : "ngap ung";
         if (!moistureAlarm && moistureExtreme) {
             moistureAlarm = true;
-            Serial.printf("[CANH BAO] Dat %s (%.1f%%) -> coi bao 3 tieng\n",
-                          soil.moisture < DRY_ALARM ? "qua kho" : "ngap ung", soil.moisture);
+            lastAlarmBeep = now;
+            Serial.printf("[CANH BAO] Dat %s (%.1f%%) -> coi bao 3 tieng\n", problem, soil.moisture);
+            beep(3);
+        } else if (moistureAlarm && moistureExtreme && now - lastAlarmBeep >= ALARM_REPEAT_INTERVAL) {
+            lastAlarmBeep = now;
+            Serial.printf("[CANH BAO] Dat van %s (%.1f%%) -> coi nhac lai 3 tieng\n", problem, soil.moisture);
             beep(3);
         } else if (moistureAlarm && moistureBackToNormal) {
             moistureAlarm = false;
+            Serial.printf("[CANH BAO] Do am ve lai %.1f%% -> het bao\n", soil.moisture);
         }
     }
 }
