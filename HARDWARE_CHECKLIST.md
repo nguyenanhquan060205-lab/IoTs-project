@@ -11,7 +11,7 @@ Bạn mở hộp kit Starter Kit / ESP32 có sẵn ra và sử dụng đúng cá
 | 1 | **Board ESP32 (WROOM-32)** | 1 cái | "Bộ não" trung tâm: Đọc cảm biến ADC, chạy thuật toán ước lượng NPK, phát WiFi/MQTT |
 | 2 | **Cảm biến độ ẩm đất / Cảm biến nước** | 1 cái | Đầu dò cắm vào đất/nước để đo điện trở/điện dung tương quan |
 | 3 | **Màn hình OLED 0.96 inch I2C (SSD1306)** | 1 cái | Hiển thị tức thời các chỉ số: Ẩm, EC, N-P-K, pH, trạng thái MQTT và giờ |
-| 4 | **Còi Buzzer + Đèn LED (Đỏ/Vàng/Xanh)** | 1 bộ | Còi kêu 3 tiếng ngắn khi đất vừa chuyển sang quá khô (< 35%) hoặc ngập úng (> 80%); đèn đỏ nguy hiểm, vàng cần chú ý, xanh tốt |
+| 4 | **Còi Buzzer + Đèn LED (Đỏ/Vàng/Xanh)** | 1 bộ | Còi kêu 3 tiếng ngắn khi đất vừa chuyển sang quá khô (< 35%) hoặc ngập úng (> 80%), còn ở đó thì 30 giây kêu lại; đèn đỏ nguy hiểm, vàng cần chú ý, xanh tốt |
 | 5 | **Breadboard MB102 & Bó dây cắm** | 1 bộ | Cắm mạch thử nghiệm không cần hàn |
 | 6 | **Cáp Micro-USB / Type-C nạp code** | 1 sợi | Cắm vào máy tính nạp firmware C++ vào ESP32 |
 
@@ -35,7 +35,7 @@ Bạn mở hộp kit Starter Kit / ESP32 có sẵn ra và sử dụng đúng cá
    - Chân SCL  ------------> Chân GPIO22 trên ESP32
 
 [ CÒI BUZZER & ĐÈN LED ]
-   - Cực Dương (+) Buzzer -> Chân GPIO25 trên ESP32 (Âm nối GND; còi chủ động hay thụ động đều được)
+   - Chân dài (+) Còi chủ động -> Chân GPIO25 trên ESP32 (chân ngắn nối GND, 2 chân cắm 2 hàng breadboard khác nhau)
    - Cực Dương (+) LED Đỏ -> Chân GPIO32 trên ESP32 (qua trở 220Ω, Âm nối GND)
    - Cực Dương (+) LED Vàng-> Chân GPIO19 trên ESP32 (qua trở 220Ω, Âm nối GND)
    - Cực Dương (+) LED Xanh-> Chân GPIO33 trên ESP32 (qua trở 220Ω, Âm nối GND)

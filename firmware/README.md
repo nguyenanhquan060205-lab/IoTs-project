@@ -23,7 +23,7 @@ Chỉ độ ẩm là số đo thật. EC, N, P, K, pH là số ước lượng (
 | GPIO34 | AO của cảm biến độ ẩm (VCC cảm biến nối **3V3**, không nối 5V) |
 | GPIO21 / GPIO22 | SDA / SCL của OLED SSD1306 (0x3C), không cắm thì firmware tự bỏ qua |
 | GPIO32 / GPIO19 / GPIO33 | LED đỏ / vàng / xanh, mỗi LED qua điện trở 220Ω xuống GND |
-| GPIO25 | Còi (+). Còi chủ động hay thụ động đều kêu vì được phát bằng PWM |
+| GPIO25 | Chân dài (+) của còi chủ động, chân ngắn (−) xuống GND. Hai chân còi cắm 2 hàng breadboard khác nhau. Dùng còi thụ động thì đổi `BUZZER_ACTIVE` thành `0` trong `main.cpp` và mắc nối tiếp điện trở 100Ω |
 
 ## Nạp code
 
@@ -44,7 +44,7 @@ Lần đầu build, PlatformIO tải toolchain ESP32 (chiếm khoảng 4 GB ổ 
 - **Lệnh từ App** (`soil_station/1/command`): `SET_SOIL_TYPE`, `CALIBRATE` (`dry` / `wet`). Sau mỗi lệnh trạm gửi ngay một bản tin để App xác nhận.
 - **Hiệu chuẩn**: loại đất và 2 mốc lưu trong NVS, rút điện vẫn giữ. Mốc mới bị từ chối nếu cách mốc còn lại dưới 300 ADC, nhưng chỉ khi mốc còn lại đã được đo thật (không so với số mặc định 200 / 3000).
 - **Log đo thời gian** (dùng cho Chương 4 của báo cáo): mỗi lần khởi động in một lần `[NTP] Da co gio sau ... ms ke tu khi co WiFi: <giờ> (ICT)`. Mỗi lần kết nối broker in `Thanh cong! (... ms, heap trong ... byte)`, trong đó số ms gồm cả bắt tay TLS và gói CONNECT.
-- **Còi**: kêu 3 tiếng ngắn khi đất vừa chuyển sang quá khô (dưới 35%) hoặc ngập úng (trên 80%). Phải về hẳn khoảng 38 - 77% mới hết báo, nên độ ẩm dao động quanh ngưỡng không làm còi kêu liên tục. Trước khi hiệu chuẩn, còi có thể kêu một lần lúc khởi động vì độ ẩm tính theo mốc mặc định.
+- **Còi**: kêu 3 tiếng ngắn khi đất vừa chuyển sang quá khô (dưới 35%) hoặc ngập úng (trên 80%). Đất vẫn ở đó thì khoảng 30 giây kêu lại 3 tiếng (vòng đo 4 giây nên thực tế là 32 giây). Phải về hẳn khoảng 38 - 77% mới hết báo, nên độ ẩm dao động quanh ngưỡng không làm còi kêu liên tục. Serial in `[CANH BAO] Dat qua kho`, `Dat van qua kho ... nhac lai` và `het bao`. Chưa hiệu chuẩn đủ 2 mốc thì độ ẩm có thể lệch và còi nhắc mỗi 30 giây. Muốn tắt tiếng khi demo mà trạm vẫn chạy thì rút dây ở chân D25.
 
 ## Lỗi thường gặp
 

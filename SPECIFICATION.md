@@ -27,7 +27,7 @@
 | 1 | **Board ESP32-WROOM-32** (30/38 chân) | Bộ xử lý trung tâm (Edge Node): Đọc ADC, chạy giải thuật ước lượng, phát WiFi/MQTT | Cấp nguồn qua cổng USB 5V |
 | 2 | **Cảm biến độ ẩm đất / Cảm biến nước** | Đầu dò cảm biến đo điện trở/điện dung đất | **Cấp nguồn 3V3** (TUYỆT ĐỐI không cắm 5V vào chân ADC) |
 | 3 | **Màn hình OLED 0.96 inch I2C** (SSD1306) | Hiển thị thông số đất tức thời tại trạm đo | Giao tiếp I2C (địa chỉ `0x3C`) |
-| 4 | **Còi Buzzer + LED đỏ/vàng/xanh** | Đèn báo 3 mức; còi kêu 3 tiếng khi đất vừa chuyển sang quá khô (< 35%) hoặc ngập úng (> 80%) | Còi GPIO25 (phát PWM, còi chủ động hay thụ động đều được), LED GPIO32 / GPIO19 / GPIO33 |
+| 4 | **Còi Buzzer + LED đỏ/vàng/xanh** | Đèn báo 3 mức; còi kêu 3 tiếng khi đất vừa chuyển sang quá khô (< 35%) hoặc ngập úng (> 80%), còn ở đó thì 30 giây kêu lại | Còi chủ động GPIO25 (bật mức cao), LED GPIO32 / GPIO19 / GPIO33 |
 | 5 | **Breadboard MB102 & Dây cắm đực-cái** | Kết nối mạch cắm không cần dùng mỏ hàn | Dễ tháo lắp khi thử nghiệm |
 
 #### 2.2. Sơ đồ kết nối chân vi điều khiển (ESP32 Pinout Mapping)
@@ -45,7 +45,7 @@
             | GPIO22 (SCL)  ---->  SCL (Màn hình OLED 0.96" I2C)
             | 3V3 / GND     ---->  Cấp nguồn nuôi OLED
             |
-            | GPIO25        ---->  Cực Dương (+) Còi Buzzer (Cực âm nối GND)
+            | GPIO25        ---->  Chân dài (+) Còi chủ động (chân ngắn nối GND)
             | GPIO32        ---->  LED Đỏ cảnh báo (qua điện trở 220Ω, âm nối GND)
             | GPIO19        ---->  LED Vàng cần chú ý (qua điện trở 220Ω, âm nối GND)
             | GPIO33        ---->  LED Xanh báo bình thường (qua điện trở 220Ω, âm nối GND)
