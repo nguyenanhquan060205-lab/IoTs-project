@@ -118,7 +118,7 @@ Mục 2 đã xóa phần tài khoản khỏi tài liệu (lần 4). Sau đó nh�
 - [ ] Chương 3 mục 3.3: bộ đệm 512 byte sửa thành **768 byte**. Kích thước bản tin để `[CHỜ SỐ ĐO]` (phase 4A bước 2 đo).
 - [ ] Chương 3 mục 3.4 và 4.4: mất Wi-Fi thì trạm dò lại 15 giây một lần (mỗi lần dò chặn tối đa khoảng 8 giây); mất broker thì thử lại 5 giây một lần.
 - [ ] Bảng 3.6: thêm `npk_normal` (đối tượng, mức N, P, K chuẩn của loại đất) và `npk_level` (đối tượng, `low / normal / high` cho từng chất), cột so với giai đoạn 1 ghi "Mới".
-- [ ] Chương 3 mục 2.2: thêm quy tắc đèn và còi theo code. Đỏ khi độ ẩm < 35% hoặc > 80%, EC > 1800 hoặc < 300, pH < 5,5. Vàng khi độ ẩm 35 – 49% hoặc 71 – 80%, hoặc N, P, K thấp hơn mức chuẩn. Còn lại là xanh. Còi kêu 3 tiếng khi độ ẩm vừa ra ngoài khoảng 35 – 80%, phải về lại khoảng 38 – 77% mới hết báo.
+- [ ] Chương 3 mục 2.2: thêm quy tắc đèn và còi theo code. Đỏ khi độ ẩm < 35% hoặc > 80%, EC > 1800 hoặc < 300, pH < 5,5. Vàng khi độ ẩm 35 – 49% hoặc 71 – 80%, hoặc N, P, K thấp hơn mức chuẩn. Còn lại là xanh. Còi kêu 3 tiếng khi độ ẩm vừa ra ngoài khoảng 35 – 80%, vẫn ở ngoài thì khoảng 30 giây kêu lại, phải về lại khoảng 38 – 77% mới hết báo.
 - [ ] Bảng 1.1 dòng 5: mốc giai đoạn 1 là **200 và 3000** (code giai đoạn 1, commit `c46466f`), không phải 100 và 3800.
 - [ ] Bảng 2.2 dòng 8084: "Trang web đánh giá sai số, MQTTX bản web".
 - [ ] Bảng 4.1 dòng Ứng dụng: điền đời máy điện thoại nhóm cung cấp, chưa có thì `[CHỜ SỐ ĐO]`. Dòng Công cụ theo dõi: "Serial Monitor, trang web đánh giá sai số, `scripts/report_measure.py`" (bỏ MQTTX, Wireshark).
