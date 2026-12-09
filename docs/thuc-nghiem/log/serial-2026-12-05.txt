@@ -1,0 +1,467 @@
+--- open COM7 @ 115200 06:54:38 reset=True
+06:54:38.984 ets Jul 29 2019 12:21:46
+06:54:38.984 
+06:54:38.986 rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+06:54:38.989 configsip: 0, SPIWP:0xee
+06:54:38.994 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+06:54:38.997 mode:DIO, clock div:2
+06:54:39.000 load:0x3fff0030,len:4640
+06:54:39.003 load:0x40078000,len:15632
+06:54:39.003 load:0x40080400,len:3164
+06:54:39.005 entry 0x4008059c
+06:54:39.947 
+06:54:39.950 ==============================================
+06:54:39.953   HE THONG DINH DUONG DAT IOT (ESP32)
+06:54:39.960 ==============================================
+06:54:39.964 Loai dat dang do: DAT VUON | Hieu chuan ADC: kho=4085, uot=2152
+06:54:41.495 Dang khoi dong WiFi Multi...
+06:54:45.373 Dang ket noi WiFi "<wifi>" (hoac "Wokwi-GUEST" khi mo phong)
+06:54:45.373 ✅ WiFi da ket noi!
+06:54:45.375    SSID: <wifi>
+06:54:45.378    Dia chi IP: <ip>
+06:54:47.206 Dang ket noi MQTT y0601019.ala.asia-southeast1.emqxsl.com:8883 (TLS)... Thanh cong! (1827 ms, heap trong 167876 byte)
+06:54:47.209 Da dang ky lang nghe: soil_station/1/command
+06:54:47.316 [SENSOR] Dat: DAT VUON | ADC: 3675 (+-37.7) | Am:  21.2% | EC:   286 | N: 22.9 | P: 11.5 | K: 31.5 (chuan 65/33/90: THAP) | pH: 6.8
+06:54:47.325 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+06:54:47.330 [CANH BAO] Dat qua kho (21.2%) -> coi bao 3 tieng
+06:54:47.888 [NTP] Da co gio sau 886 ms ke tu khi co WiFi: 2026-12-05 06:54:47 (ICT)
+06:54:51.313 [SENSOR] Dat: DAT VUON | ADC: 3634 (+-51.8) | Am:  23.3% | EC:   315 | N: 25.2 | P: 12.6 | K: 34.6 (chuan 65/33/90: THAP) | pH: 6.8
+06:54:51.322 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+06:54:55.313 [SENSOR] Dat: DAT VUON | ADC: 3649 (+-39.2) | Am:  22.6% | EC:   305 | N: 24.4 | P: 12.2 | K: 33.5 (chuan 65/33/90: THAP) | pH: 6.8
+06:54:55.322 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+06:54:59.313 [SENSOR] Dat: DAT VUON | ADC: 3647 (+-29.2) | Am:  22.7% | EC:   306 | N: 24.5 | P: 12.2 | K: 33.6 (chuan 65/33/90: THAP) | pH: 6.8
+06:54:59.322 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+06:55:03.312 ����������������������������������������������������������������18 (+-46.2) | Am:  24.2% | EC:   326 | N: 26.1 | P: 13.0 | K: 35.9 (chuan 65/33/90: THAP) | pH: 6.8
+06:55:03.322 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+06:55:07.312 [SENSOR] Dat: DAT VUON | ADC: 3656 (+-38.9) | Am:  22.2% | EC:   300 | N: 24.0 | P: 12.0 | K: 33.0 (chuan 65/33/90: THAP) | pH: 6.8
+06:55:07.322 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+06:55:11.312 [SENSOR] Dat: DAT VUON | ADC: 3643 (+-34.5) | Am:  22.9% | EC:   309 | N: 24.7 | P: 12.3 | K: 34.0 (chuan 65/33/90: THAP) | pH: 6.8
+06:55:11.321 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+06:55:15.312 [SENSOR] Dat: DAT VUON | ADC: 3636 (+-29.8) | Am:  23.2% | EC:   314 | N: 25.1 | P: 12.5 | K: 34.5 (chuan 65/33/90: THAP) | pH: 6.8
+06:55:15.321 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+06:55:19.312 [SENSOR] Dat: DAT VUON | ADC: 3633 (+-23.6) | Am:  23.4% | EC:   316 | N: 25.3 | P: 12.6 | K: 34.7 (chuan 65/33/90: THAP) | pH: 6.8
+06:55:19.321 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+06:55:19.326 [CANH BAO] Dat van qua kho (23.4%) -> coi nhac lai 3 tieng
+06:55:23.312 [SENSOR] Dat: DAT VUON | ADC: 3619 (+-53.8) | Am:  24.1% | EC:   325 | N: 26.0 | P: 13.0 | K: 35.8 (chuan 65/33/90: THAP) | pH: 6.8
+06:55:23.322 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+06:55:27.312 [SENSOR] Dat: DAT VUON | ADC: 3624 (+-28.5) | Am:  23.8% | EC:   322 | N: 25.8 | P: 12.9 | K: 35.4 (chuan 65/33/90: THAP) | pH: 6.8
+06:55:27.320 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+06:55:31.311 [SENSOR] Dat: DAT VUON | ADC: 4095 (+-56.4) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 65/33/90: THAP) | pH: 7.1
+06:55:31.320 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+06:55:35.311 [SENSOR] Dat: DAT VUON | ADC: 4095 (+-0.0) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 65/33/90: THAP) | pH: 7.1
+06:55:35.320 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+06:55:39.311 [SENSOR] Dat: DAT VUON | ADC: 4095 (+-0.0) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 65/33/90: THAP) | pH: 7.1
+06:55:39.320 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+06:55:43.310 [SENSOR] Dat: DAT VUON | ADC: 4095 (+-0.0) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 65/33/90: THAP) | pH: 7.1
+06:55:43.319 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+06:55:47.310 [SENSOR] Dat: DAT VUON | ADC: 4095 (+-0.0) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 65/33/90: THAP) | pH: 7.1
+06:55:47.319 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+06:55:51.310 [SENSOR] Dat: DAT VUON | ADC: 4095 (+-27.3) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 65/33/90: THAP) | pH: 7.1
+06:55:51.320 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+06:55:51.325 [CANH BAO] Dat van qua kho (0.0%) -> coi nhac lai 3 tieng
+06:55:55.310 [SENSOR] Dat: DAT VUON | ADC: 4095 (+-0.0) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 65/33/90: THAP) | pH: 7.1
+06:55:55.320 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+06:55:59.310 [SENSOR] Dat: DAT VUON | ADC: 4095 (+-0.0) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 65/33/90: THAP) | pH: 7.1
+06:55:59.319 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+06:56:03.309 [SENSOR] Dat: DAT VUON | ADC: 4095 (+-0.0) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 65/33/90: THAP) | pH: 7.1
+06:56:03.319 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+06:56:07.309 [SENSOR] Dat: DAT VUON | ADC: 4095 (+-58.4) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 65/33/90: THAP) | pH: 7.1
+06:56:07.319 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+06:56:11.310 [SENSOR] Dat: DAT VUON | ADC: 2340 (+-10.9) | Am:  90.3% | EC:  1219 | N: 97.5 | P: 48.7 | K: 134.1 (chuan 65/33/90: CAO) | pH: 6.0
+06:56:11.320 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+06:56:15.310 [SENSOR] Dat: DAT VUON | ADC: 2371 (+-15.8) | Am:  88.7% | EC:  1197 | N: 95.8 | P: 47.9 | K: 131.7 (chuan 65/33/90: CAO) | pH: 6.0
+06:56:15.319 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+06:56:19.309 [SENSOR] Dat: DAT VUON | ADC: 2392 (+-10.9) | Am:  87.6% | EC:  1182 | N: 94.6 | P: 47.3 | K: 130.1 (chuan 65/33/90: CAO) | pH: 6.0
+06:56:19.319 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+06:56:23.309 [SENSOR] Dat: DAT VUON | ADC: 2411 (+-12.7) | Am:  86.6% | EC:  1169 | N: 93.5 | P: 46.8 | K: 128.6 (chuan 65/33/90: CAO) | pH: 6.1
+06:56:23.318 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+06:56:23.322 [CANH BAO] Dat van ngap ung (86.6%) -> coi nhac lai 3 tieng
+06:56:27.308 [SENSOR] Dat: DAT VUON | ADC: 2401 (+-12.3) | Am:  87.1% | EC:  1176 | N: 94.1 | P: 47.0 | K: 129.4 (chuan 65/33/90: CAO) | pH: 6.1
+06:56:27.317 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+06:56:31.309 [SENSOR] Dat: DAT VUON | ADC: 2250 (+-11.4) | Am:  94.9% | EC:  1282 | N: 102.5 | P: 51.3 | K: 141.0 (chuan 65/33/90: CAO) | pH: 6.0
+06:56:31.318 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+06:56:35.309 [SENSOR] Dat: DAT VUON | ADC: 2274 (+-15.9) | Am:  93.7% | EC:  1265 | N: 101.2 | P: 50.6 | K: 139.1 (chuan 65/33/90: CAO) | pH: 6.0
+06:56:35.318 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+06:56:39.308 [SENSOR] Dat: DAT VUON | ADC: 2277 (+-15.9) | Am:  93.5% | EC:  1263 | N: 101.0 | P: 50.5 | K: 138.9 (chuan 65/33/90: CAO) | pH: 6.0
+06:56:39.318 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+06:56:43.308 [SENSOR] Dat: DAT VUON | ADC: 2267 (+-13.1) | Am:  94.1% | EC:  1270 | N: 101.6 | P: 50.8 | K: 139.7 (chuan 65/33/90: CAO) | pH: 6.0
+06:56:43.317 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+06:56:47.308 [SENSOR] Dat: DAT VUON | ADC: 2264 (+-21.3) | Am:  94.2% | EC:  1272 | N: 101.7 | P: 50.9 | K: 139.9 (chuan 65/33/90: CAO) | pH: 6.0
+06:56:47.317 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+06:56:51.308 [SENSOR] Dat: DAT VUON | ADC: 2268 (+-22.0) | Am:  94.0% | EC:  1269 | N: 101.5 | P: 50.8 | K: 139.6 (chuan 65/33/90: CAO) | pH: 6.0
+06:56:51.318 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+06:56:55.309 [SENSOR] Dat: DAT VUON | ADC: 2274 (+-15.8) | Am:  93.7% | EC:  1265 | N: 101.2 | P: 50.6 | K: 139.1 (chuan 65/33/90: CAO) | pH: 6.0
+06:56:55.317 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+06:56:55.323 [CANH BAO] Dat van ngap ung (93.7%) -> coi nhac lai 3 tieng
+06:56:59.308 [SENSOR] Dat: DAT VUON | ADC: 2268 (+-21.7) | Am:  94.0% | EC:  1269 | N: 101.5 | P: 50.8 | K: 139.6 (chuan 65/33/90: CAO) | pH: 6.0
+06:56:59.319 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+06:57:03.308 [SENSOR] Dat: DAT VUON | ADC: 2272 (+-11.4) | Am:  93.8% | EC:  1266 | N: 101.3 | P: 50.6 | K: 139.3 (chuan 65/33/90: CAO) | pH: 6.0
+06:57:03.316 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+06:57:07.307 [SENSOR] Dat: DAT VUON | ADC: 2261 (+-18.4) | Am:  94.4% | EC:  1274 | N: 101.9 | P: 51.0 | K: 140.1 (chuan 65/33/90: CAO) | pH: 6.0
+06:57:07.316 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+06:57:11.307 [SENSOR] Dat: DAT VUON | ADC: 2266 (+-15.4) | Am:  94.1% | EC:  1270 | N: 101.6 | P: 50.8 | K: 139.7 (chuan 65/33/90: CAO) | pH: 6.0
+06:57:11.316 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+06:57:15.308 [SENSOR] Dat: DAT VUON | ADC: 2251 (+-13.4) | Am:  94.9% | EC:  1281 | N: 102.5 | P: 51.2 | K: 140.9 (chuan 65/33/90: CAO) | pH: 6.0
+06:57:15.316 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+06:57:19.306 [SENSOR] Dat: DAT VUON | ADC: 2256 (+-13.4) | Am:  94.6% | EC:  1277 | N: 102.2 | P: 51.1 | K: 140.5 (chuan 65/33/90: CAO) | pH: 6.0
+06:57:19.316 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+06:57:23.306 [SENSOR] Dat: DAT VUON | ADC: 2248 (+-20.1) | Am:  95.0% | EC:  1283 | N: 102.6 | P: 51.3 | K: 141.1 (chuan 65/33/90: CAO) | pH: 6.0
+06:57:23.315 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+06:57:27.306 [SENSOR] Dat: DAT VUON | ADC: 2252 (+-11.8) | Am:  94.8% | EC:  1280 | N: 102.4 | P: 51.2 | K: 140.8 (chuan 65/33/90: CAO) | pH: 6.0
+06:57:27.315 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+06:57:27.321 [CANH BAO] Dat van ngap ung (94.8%) -> coi nhac lai 3 tieng
+06:57:31.306 [SENSOR] Dat: DAT VUON | ADC: 2248 (+-23.0) | Am:  95.0% | EC:  1283 | N: 102.6 | P: 51.3 | K: 141.1 (chuan 65/33/90: CAO) | pH: 6.0
+06:57:31.315 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+06:57:35.306 [SENSOR] Dat: DAT VUON | ADC: 2252 (+-22.6) | Am:  94.8% | EC:  1280 | N: 102.4 | P: 51.2 | K: 140.8 (chuan 65/33/90: CAO) | pH: 6.0
+06:57:35.315 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+06:57:39.306 [SENSOR] Dat: DAT VUON | ADC: 2248 (+-14.8) | Am:  95.0% | EC:  1283 | N: 102.6 | P: 51.3 | K: 141.1 (chuan 65/33/90: CAO) | pH: 6.0
+06:57:39.315 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+06:57:43.306 [SENSOR] Dat: DAT VUON | ADC: 2237 (+-13.5) | Am:  95.6% | EC:  1291 | N: 103.3 | P: 51.6 | K: 142.0 (chuan 65/33/90: CAO) | pH: 6.0
+06:57:43.315 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+06:57:47.306 [SENSOR] Dat: DAT VUON | ADC: 2248 (+-11.9) | Am:  95.0% | EC:  1283 | N: 102.6 | P: 51.3 | K: 141.1 (chuan 65/33/90: CAO) | pH: 6.0
+06:57:47.315 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+06:57:51.305 [SENSOR] Dat: DAT VUON | ADC: 2241 (+-20.6) | Am:  95.4% | EC:  1288 | N: 103.0 | P: 51.5 | K: 141.7 (chuan 65/33/90: CAO) | pH: 6.0
+06:57:51.315 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+06:57:55.305 [SENSOR] Dat: DAT VUON | ADC: 2241 (+-19.6) | Am:  95.4% | EC:  1288 | N: 103.0 | P: 51.5 | K: 141.7 (chuan 65/33/90: CAO) | pH: 6.0
+06:57:55.314 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+06:57:59.305 [SENSOR] Dat: DAT VUON | ADC: 2245 (+-16.9) | Am:  95.2% | EC:  1285 | N: 102.8 | P: 51.4 | K: 141.4 (chuan 65/33/90: CAO) | pH: 6.0
+06:57:59.314 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+06:57:59.319 [CANH BAO] Dat van ngap ung (95.2%) -> coi nhac lai 3 tieng
+06:58:03.305 [SENSOR] Dat: DAT VUON | ADC: 2248 (+-14.1) | Am:  95.0% | EC:  1283 | N: 102.6 | P: 51.3 | K: 141.1 (chuan 65/33/90: CAO) | pH: 6.0
+06:58:03.315 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+06:58:07.304 [SENSOR] Dat: DAT VUON | ADC: 2246 (+-16.4) | Am:  95.1% | EC:  1284 | N: 102.7 | P: 51.4 | K: 141.3 (chuan 65/33/90: CAO) | pH: 6.0
+06:58:07.314 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+06:58:11.304 [SENSOR] Dat: DAT VUON | ADC: 4066 (+-108.3) | Am:   1.0% | EC:    13 | N:  1.1 | P:  0.5 | K:  1.5 (chuan 65/33/90: THAP) | pH: 7.1
+06:58:11.313 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+06:58:15.304 [SENSOR] Dat: DAT VUON | ADC: 4063 (+-112.6) | Am:   1.1% | EC:    15 | N:  1.2 | P:  0.6 | K:  1.7 (chuan 65/33/90: THAP) | pH: 7.1
+06:58:15.313 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+06:58:19.303 [SENSOR] Dat: DAT VUON | ADC: 4095 (+-36.5) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 65/33/90: THAP) | pH: 7.1
+06:58:19.313 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+06:58:23.304 [SENSOR] Dat: DAT VUON | ADC: 4095 (+-88.0) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 65/33/90: THAP) | pH: 7.1
+06:58:23.313 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+06:58:27.303 [SENSOR] Dat: DAT VUON | ADC: 4093 (+-37.1) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 65/33/90: THAP) | pH: 7.1
+06:58:27.312 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+06:58:31.303 [SENSOR] Dat: DAT VUON | ADC: 3997 (+-94.5) | Am:   4.6% | EC:    61 | N:  4.9 | P:  2.5 | K:  6.8 (chuan 65/33/90: THAP) | pH: 7.0
+06:58:31.313 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+06:58:31.317 [CANH BAO] Dat van qua kho (4.6%) -> coi nhac lai 3 tieng
+06:58:35.303 [SENSOR] Dat: DAT VUON | ADC: 4044 (+-65.5) | Am:   2.1% | EC:    29 | N:  2.3 | P:  1.1 | K:  3.1 (chuan 65/33/90: THAP) | pH: 7.1
+06:58:35.312 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+06:58:39.303 [SENSOR] Dat: DAT VUON | ADC: 4087 (+-121.5) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 65/33/90: THAP) | pH: 7.1
+06:58:39.313 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+06:58:42.872 
+06:58:42.880 [MQTT] Nhan lenh tu App Mobile: {"action":"SET_SOIL_TYPE","soil_type":"barren","timestamp":1796428722}
+06:58:42.881 => LOAI DAT DANG DO: BAC MAU
+06:58:42.982 [SENSOR] Dat: BAC MAU  | ADC: 4095 (+-20.1) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 20/10/30: THAP) | pH: 6.4
+06:58:42.991 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+06:58:46.981 [SENSOR] Dat: BAC MAU  | ADC: 4095 (+-49.2) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 20/10/30: THAP) | pH: 6.4
+06:58:46.991 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+06:58:50.981 [SENSOR] Dat: BAC MAU  | ADC: 3650 (+-74.0) | Am:  22.5% | EC:    90 | N:  7.2 | P:  3.6 | K:  9.9 (chuan 20/10/30: THAP) | pH: 6.1
+06:58:50.991 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+06:58:54.981 [SENSOR] Dat: BAC MAU  | ADC: 3682 (+-122.8) | Am:  20.8% | EC:    83 | N:  6.7 | P:  3.3 | K:  9.2 (chuan 20/10/30: THAP) | pH: 6.1
+06:58:54.991 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+06:58:58.981 [SENSOR] Dat: BAC MAU  | ADC: 3636 (+-97.6) | Am:  23.2% | EC:    93 | N:  7.4 | P:  3.7 | K: 10.2 (chuan 20/10/30: THAP) | pH: 6.1
+06:58:58.991 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+06:59:02.981 [SENSOR] Dat: BAC MAU  | ADC: 3612 (+-80.0) | Am:  24.5% | EC:    98 | N:  7.8 | P:  3.9 | K: 10.8 (chuan 20/10/30: THAP) | pH: 6.1
+06:59:02.991 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+06:59:02.995 [CANH BAO] Dat van qua kho (24.5%) -> coi nhac lai 3 tieng
+06:59:06.980 [SENSOR] Dat: BAC MAU  | ADC: 3648 (+-131.1) | Am:  22.6% | EC:    90 | N:  7.2 | P:  3.6 | K:  9.9 (chuan 20/10/30: THAP) | pH: 6.1
+06:59:06.990 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+06:59:10.981 [SENSOR] Dat: BAC MAU  | ADC: 3579 (+-135.9) | Am:  26.2% | EC:   105 | N:  8.4 | P:  4.2 | K: 11.5 (chuan 20/10/30: THAP) | pH: 6.1
+06:59:10.990 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+06:59:14.981 [SENSOR] Dat: BAC MAU  | ADC: 3662 (+-99.0) | Am:  21.9% | EC:    88 | N:  7.0 | P:  3.5 | K:  9.6 (chuan 20/10/30: THAP) | pH: 6.1
+06:59:14.991 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+06:59:18.980 [SENSOR] Dat: BAC MAU  | ADC: 3618 (+-121.2) | Am:  24.2% | EC:    97 | N:  7.7 | P:  3.9 | K: 10.6 (chuan 20/10/30: THAP) | pH: 6.1
+06:59:18.990 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+06:59:22.980 [SENSOR] Dat: BAC MAU  | ADC: 3664 (+-100.0) | Am:  21.8% | EC:    87 | N:  7.0 | P:  3.5 | K:  9.6 (chuan 20/10/30: THAP) | pH: 6.1
+06:59:22.989 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+06:59:26.980 [SENSOR] Dat: BAC MAU  | ADC: 3673 (+-91.0) | Am:  21.3% | EC:    85 | N:  6.8 | P:  3.4 | K:  9.4 (chuan 20/10/30: THAP) | pH: 6.1
+06:59:26.990 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+06:59:30.980 [SENSOR] Dat: BAC MAU  | ADC: 3581 (+-78.9) | Am:  26.1% | EC:   104 | N:  8.3 | P:  4.2 | K: 11.5 (chuan 20/10/30: THAP) | pH: 6.1
+06:59:30.990 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+06:59:34.979 [SENSOR] Dat: BAC MAU  | ADC: 3636 (+-151.2) | Am:  23.2% | EC:    93 | N:  7.4 | P:  3.7 | K: 10.2 (chuan 20/10/30: THAP) | pH: 6.1
+06:59:34.988 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+06:59:34.994 [CANH BAO] Dat van qua kho (23.2%) -> coi nhac lai 3 tieng
+06:59:38.979 [SENSOR] Dat: BAC MAU  | ADC: 3578 (+-69.5) | Am:  26.2% | EC:   105 | N:  8.4 | P:  4.2 | K: 11.5 (chuan 20/10/30: THAP) | pH: 6.1
+06:59:38.988 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+06:59:42.979 [SENSOR] Dat: BAC MAU  | ADC: 3615 (+-125.6) | Am:  24.3% | EC:    97 | N:  7.8 | P:  3.9 | K: 10.7 (chuan 20/10/30: THAP) | pH: 6.1
+06:59:42.988 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+06:59:46.979 [SENSOR] Dat: BAC MAU  | ADC: 3529 (+-132.8) | Am:  28.8% | EC:   115 | N:  9.2 | P:  4.6 | K: 12.7 (chuan 20/10/30: THAP) | pH: 6.1
+06:59:46.988 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+06:59:50.979 [SENSOR] Dat: BAC MAU  | ADC: 3643 (+-104.1) | Am:  22.9% | EC:    91 | N:  7.3 | P:  3.7 | K: 10.1 (chuan 20/10/30: THAP) | pH: 6.1
+06:59:50.988 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+06:59:54.978 [SENSOR] Dat: BAC MAU  | ADC: 3602 (+-111.4) | Am:  25.0% | EC:   100 | N:  8.0 | P:  4.0 | K: 11.0 (chuan 20/10/30: THAP) | pH: 6.1
+06:59:54.988 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+06:59:58.978 [SENSOR] Dat: BAC MAU  | ADC: 3614 (+-108.7) | Am:  24.4% | EC:    97 | N:  7.8 | P:  3.9 | K: 10.7 (chuan 20/10/30: THAP) | pH: 6.1
+06:59:58.988 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:00:02.978 [SENSOR] Dat: BAC MAU  | ADC: 3575 (+-108.2) | Am:  26.4% | EC:   106 | N:  8.4 | P:  4.2 | K: 11.6 (chuan 20/10/30: THAP) | pH: 6.1
+07:00:02.988 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:00:06.978 [SENSOR] Dat: BAC MAU  | ADC: 3554 (+-93.8) | Am:  27.5% | EC:   110 | N:  8.8 | P:  4.4 | K: 12.1 (chuan 20/10/30: THAP) | pH: 6.1
+07:00:06.987 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:00:06.992 [CANH BAO] Dat van qua kho (27.5%) -> coi nhac lai 3 tieng
+07:00:10.977 [SENSOR] Dat: BAC MAU  | ADC: 3637 (+-139.1) | Am:  23.2% | EC:    93 | N:  7.4 | P:  3.7 | K: 10.2 (chuan 20/10/30: THAP) | pH: 6.1
+07:00:10.986 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:00:14.978 [SENSOR] Dat: BAC MAU  | ADC: 3531 (+-74.7) | Am:  28.7% | EC:   115 | N:  9.2 | P:  4.6 | K: 12.6 (chuan 20/10/30: THAP) | pH: 6.1
+07:00:14.988 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:00:18.978 [SENSOR] Dat: BAC MAU  | ADC: 3571 (+-138.2) | Am:  26.6% | EC:   106 | N:  8.5 | P:  4.3 | K: 11.7 (chuan 20/10/30: THAP) | pH: 6.1
+07:00:18.987 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:00:22.977 [SENSOR] Dat: BAC MAU  | ADC: 3503 (+-79.4) | Am:  30.1% | EC:   120 | N:  9.6 | P:  4.8 | K: 13.2 (chuan 20/10/30: THAP) | pH: 6.0
+07:00:22.987 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:00:26.977 [SENSOR] Dat: BAC MAU  | ADC: 3531 (+-83.0) | Am:  28.7% | EC:   115 | N:  9.2 | P:  4.6 | K: 12.6 (chuan 20/10/30: THAP) | pH: 6.1
+07:00:26.987 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:00:30.977 [SENSOR] Dat: BAC MAU  | ADC: 3516 (+-142.2) | Am:  29.4% | EC:   118 | N:  9.4 | P:  4.7 | K: 13.0 (chuan 20/10/30: THAP) | pH: 6.0
+07:00:30.986 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:00:34.977 [SENSOR] Dat: BAC MAU  | ADC: 3563 (+-107.7) | Am:  27.0% | EC:   108 | N:  8.6 | P:  4.3 | K: 11.9 (chuan 20/10/30: THAP) | pH: 6.1
+07:00:34.986 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:00:38.977 [SENSOR] Dat: BAC MAU  | ADC: 3557 (+-87.8) | Am:  27.3% | EC:   109 | N:  8.7 | P:  4.4 | K: 12.0 (chuan 20/10/30: THAP) | pH: 6.1
+07:00:38.986 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:00:38.991 [CANH BAO] Dat van qua kho (27.3%) -> coi nhac lai 3 tieng
+07:00:42.976 [SENSOR] Dat: BAC MAU  | ADC: 3493 (+-58.6) | Am:  30.6% | EC:   123 | N:  9.8 | P:  4.9 | K: 13.5 (chuan 20/10/30: THAP) | pH: 6.0
+07:00:42.985 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:00:46.976 [SENSOR] Dat: BAC MAU  | ADC: 3534 (+-68.6) | Am:  28.5% | EC:   114 | N:  9.1 | P:  4.6 | K: 12.5 (chuan 20/10/30: THAP) | pH: 6.1
+07:00:46.985 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:00:50.976 [SENSOR] Dat: BAC MAU  | ADC: 3588 (+-114.0) | Am:  25.7% | EC:   103 | N:  8.2 | P:  4.1 | K: 11.3 (chuan 20/10/30: THAP) | pH: 6.1
+07:00:50.985 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:00:54.976 [SENSOR] Dat: BAC MAU  | ADC: 3476 (+-109.9) | Am:  31.5% | EC:   126 | N: 10.1 | P:  5.0 | K: 13.9 (chuan 20/10/30: THAP) | pH: 6.0
+07:00:54.985 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:00:58.976 [SENSOR] Dat: BAC MAU  | ADC: 3512 (+-114.3) | Am:  29.6% | EC:   119 | N:  9.5 | P:  4.7 | K: 13.0 (chuan 20/10/30: THAP) | pH: 6.0
+07:00:58.985 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:01:02.976 [SENSOR] Dat: BAC MAU  | ADC: 3539 (+-97.3) | Am:  28.2% | EC:   113 | N:  9.0 | P:  4.5 | K: 12.4 (chuan 20/10/30: THAP) | pH: 6.1
+07:01:02.985 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:01:06.975 [SENSOR] Dat: BAC MAU  | ADC: 3497 (+-87.7) | Am:  30.4% | EC:   122 | N:  9.7 | P:  4.9 | K: 13.4 (chuan 20/10/30: THAP) | pH: 6.0
+07:01:06.985 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:01:10.975 [SENSOR] Dat: BAC MAU  | ADC: 3522 (+-85.7) | Am:  29.1% | EC:   117 | N:  9.3 | P:  4.7 | K: 12.8 (chuan 20/10/30: THAP) | pH: 6.1
+07:01:10.984 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:01:10.990 [CANH BAO] Dat van qua kho (29.1%) -> coi nhac lai 3 tieng
+07:01:14.975 [SENSOR] Dat: BAC MAU  | ADC: 3477 (+-138.2) | Am:  31.5% | EC:   126 | N: 10.1 | P:  5.0 | K: 13.8 (chuan 20/10/30: THAP) | pH: 6.0
+07:01:14.985 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:01:18.975 [SENSOR] Dat: BAC MAU  | ADC: 3555 (+-94.3) | Am:  27.4% | EC:   110 | N:  8.8 | P:  4.4 | K: 12.1 (chuan 20/10/30: THAP) | pH: 6.1
+07:01:18.984 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:01:22.975 [SENSOR] Dat: BAC MAU  | ADC: 3559 (+-121.4) | Am:  27.2% | EC:   109 | N:  8.7 | P:  4.4 | K: 12.0 (chuan 20/10/30: THAP) | pH: 6.1
+07:01:22.984 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:01:26.975 [SENSOR] Dat: BAC MAU  | ADC: 3477 (+-104.2) | Am:  31.5% | EC:   126 | N: 10.1 | P:  5.0 | K: 13.8 (chuan 20/10/30: THAP) | pH: 6.0
+07:01:26.984 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:01:30.974 [SENSOR] Dat: BAC MAU  | ADC: 3519 (+-93.2) | Am:  29.3% | EC:   117 | N:  9.4 | P:  4.7 | K: 12.9 (chuan 20/10/30: THAP) | pH: 6.0
+07:01:30.984 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:01:34.974 [SENSOR] Dat: BAC MAU  | ADC: 3438 (+-141.3) | Am:  33.5% | EC:   134 | N: 10.7 | P:  5.4 | K: 14.7 (chuan 20/10/30: THAP) | pH: 6.0
+07:01:34.983 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:01:38.974 [SENSOR] Dat: BAC MAU  | ADC: 3519 (+-89.8) | Am:  29.3% | EC:   117 | N:  9.4 | P:  4.7 | K: 12.9 (chuan 20/10/30: THAP) | pH: 6.0
+07:01:38.983 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:01:42.974 [SENSOR] Dat: BAC MAU  | ADC: 3505 (+-103.5) | Am:  30.0% | EC:   120 | N:  9.6 | P:  4.8 | K: 13.2 (chuan 20/10/30: THAP) | pH: 6.0
+07:01:42.983 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:01:42.989 [CANH BAO] Dat van qua kho (30.0%) -> coi nhac lai 3 tieng
+07:01:46.973 [SENSOR] Dat: BAC MAU  | ADC: 3530 (+-89.6) | Am:  28.7% | EC:   115 | N:  9.2 | P:  4.6 | K: 12.6 (chuan 20/10/30: THAP) | pH: 6.1
+07:01:46.982 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:01:50.973 [SENSOR] Dat: BAC MAU  | ADC: 3560 (+-117.3) | Am:  27.2% | EC:   109 | N:  8.7 | P:  4.3 | K: 12.0 (chuan 20/10/30: THAP) | pH: 6.1
+07:01:50.983 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:01:54.973 [SENSOR] Dat: BAC MAU  | ADC: 3451 (+-115.2) | Am:  32.8% | EC:   131 | N: 10.5 | P:  5.2 | K: 14.4 (chuan 20/10/30: THAP) | pH: 6.0
+07:01:54.983 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:01:58.973 [SENSOR] Dat: BAC MAU  | ADC: 3500 (+-80.1) | Am:  30.3% | EC:   121 | N:  9.7 | P:  4.8 | K: 13.3 (chuan 20/10/30: THAP) | pH: 6.0
+07:01:58.982 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:02:02.973 ����������������������������������������������������������������03 (+-95.7) | Am:  30.1% | EC:   120 | N:  9.6 | P:  4.8 | K: 13.2 (chuan 20/10/30: THAP) | pH: 6.0
+07:02:02.982 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:02:06.973 [SENSOR] Dat: BAC MAU  | ADC: 3479 (+-93.7) | Am:  31.4% | EC:   125 | N: 10.0 | P:  5.0 | K: 13.8 (chuan 20/10/30: THAP) | pH: 6.0
+07:02:06.982 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:02:10.972 [SENSOR] Dat: BAC MAU  | ADC: 3549 (+-109.6) | Am:  27.7% | EC:   111 | N:  8.9 | P:  4.4 | K: 12.2 (chuan 20/10/30: THAP) | pH: 6.1
+07:02:10.981 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:02:14.972 [SENSOR] Dat: BAC MAU  | ADC: 3473 (+-77.7) | Am:  31.7% | EC:   127 | N: 10.1 | P:  5.1 | K: 13.9 (chuan 20/10/30: THAP) | pH: 6.0
+07:02:14.981 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:02:14.986 [CANH BAO] Dat van qua kho (31.7%) -> coi nhac lai 3 tieng
+07:02:18.972 [SENSOR] Dat: BAC MAU  | ADC: 3524 (+-133.6) | Am:  29.0% | EC:   116 | N:  9.3 | P:  4.6 | K: 12.8 (chuan 20/10/30: THAP) | pH: 6.1
+07:02:18.982 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:02:22.972 [SENSOR] Dat: BAC MAU  | ADC: 3465 (+-74.2) | Am:  32.1% | EC:   128 | N: 10.3 | P:  5.1 | K: 14.1 (chuan 20/10/30: THAP) | pH: 6.0
+07:02:22.981 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:02:26.972 [SENSOR] Dat: BAC MAU  | ADC: 3533 (+-123.2) | Am:  28.6% | EC:   114 | N:  9.1 | P:  4.6 | K: 12.6 (chuan 20/10/30: THAP) | pH: 6.1
+07:02:26.981 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:02:30.971 [SENSOR] Dat: BAC MAU  | ADC: 3477 (+-83.4) | Am:  31.5% | EC:   126 | N: 10.1 | P:  5.0 | K: 13.8 (chuan 20/10/30: THAP) | pH: 6.0
+07:02:30.981 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:02:34.972 [SENSOR] Dat: BAC MAU  | ADC: 3532 (+-129.7) | Am:  28.6% | EC:   114 | N:  9.2 | P:  4.6 | K: 12.6 (chuan 20/10/30: THAP) | pH: 6.1
+07:02:34.981 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:02:38.971 [SENSOR] Dat: BAC MAU  | ADC: 3433 (+-73.6) | Am:  33.7% | EC:   135 | N: 10.8 | P:  5.4 | K: 14.8 (chuan 20/10/30: THAP) | pH: 6.0
+07:02:38.980 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:02:42.971 [SENSOR] Dat: BAC MAU  | ADC: 3549 (+-103.9) | Am:  27.7% | EC:   111 | N:  8.9 | P:  4.4 | K: 12.2 (chuan 20/10/30: THAP) | pH: 6.1
+07:02:42.980 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:02:46.971 [SENSOR] Dat: BAC MAU  | ADC: 3507 (+-94.3) | Am:  29.9% | EC:   120 | N:  9.6 | P:  4.8 | K: 13.2 (chuan 20/10/30: THAP) | pH: 6.0
+07:02:46.980 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:02:46.985 [CANH BAO] Dat van qua kho (29.9%) -> coi nhac lai 3 tieng
+07:02:50.971 [SENSOR] Dat: BAC MAU  | ADC: 3495 (+-90.1) | Am:  30.5% | EC:   122 | N:  9.8 | P:  4.9 | K: 13.4 (chuan 20/10/30: THAP) | pH: 6.0
+07:02:50.980 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:02:54.970 [SENSOR] Dat: BAC MAU  | ADC: 3444 (+-77.4) | Am:  33.2% | EC:   133 | N: 10.6 | P:  5.3 | K: 14.6 (chuan 20/10/30: THAP) | pH: 6.0
+07:02:54.980 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:02:58.970 [SENSOR] Dat: BAC MAU  | ADC: 3529 (+-101.0) | Am:  28.8% | EC:   115 | N:  9.2 | P:  4.6 | K: 12.7 (chuan 20/10/30: THAP) | pH: 6.1
+07:02:58.979 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:03:02.970 [SENSOR] Dat: BAC MAU  | ADC: 3531 (+-105.6) | Am:  28.7% | EC:   115 | N:  9.2 | P:  4.6 | K: 12.6 (chuan 20/10/30: THAP) | pH: 6.1
+07:03:02.980 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:03:06.970 [SENSOR] Dat: BAC MAU  | ADC: 3409 (+-133.4) | Am:  35.0% | EC:   140 | N: 11.2 | P:  5.6 | K: 15.4 (chuan 20/10/30: THAP) | pH: 6.0
+07:03:06.979 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:03:10.970 [SENSOR] Dat: BAC MAU  | ADC: 3488 (+-128.8) | Am:  30.9% | EC:   124 | N:  9.9 | P:  4.9 | K: 13.6 (chuan 20/10/30: THAP) | pH: 6.0
+07:03:10.979 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:03:14.969 [SENSOR] Dat: BAC MAU  | ADC: 3437 (+-71.1) | Am:  33.5% | EC:   134 | N: 10.7 | P:  5.4 | K: 14.8 (chuan 20/10/30: THAP) | pH: 6.0
+07:03:14.979 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:03:18.969 [SENSOR] Dat: BAC MAU  | ADC: 3493 (+-106.6) | Am:  30.6% | EC:   123 | N:  9.8 | P:  4.9 | K: 13.5 (chuan 20/10/30: THAP) | pH: 6.0
+07:03:18.978 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:03:18.984 [CANH BAO] Dat van qua kho (30.6%) -> coi nhac lai 3 tieng
+07:03:22.969 [SENSOR] Dat: BAC MAU  | ADC: 3467 (+-54.5) | Am:  32.0% | EC:   128 | N: 10.2 | P:  5.1 | K: 14.1 (chuan 20/10/30: THAP) | pH: 6.0
+07:03:22.978 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:03:26.969 [SENSOR] Dat: BAC MAU  | ADC: 3423 (+-135.4) | Am:  34.2% | EC:   137 | N: 11.0 | P:  5.5 | K: 15.1 (chuan 20/10/30: THAP) | pH: 6.0
+07:03:26.978 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:03:30.969 ����������������������������������������������������������������84 (+-68.3) | Am:  31.1% | EC:   124 | N:  9.9 | P:  5.0 | K: 13.7 (chuan 20/10/30: THAP) | pH: 6.0
+07:03:30.979 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:03:34.969 [SENSOR] Dat: BAC MAU  | ADC: 3416 (+-126.0) | Am:  34.6% | EC:   138 | N: 11.1 | P:  5.5 | K: 15.2 (chuan 20/10/30: THAP) | pH: 6.0
+07:03:34.978 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:03:38.968 [SENSOR] Dat: BAC MAU  | ADC: 3486 (+-132.0) | Am:  31.0% | EC:   124 | N:  9.9 | P:  5.0 | K: 13.6 (chuan 20/10/30: THAP) | pH: 6.0
+07:03:38.978 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:03:42.968 [SENSOR] Dat: BAC MAU  | ADC: 3499 (+-102.3) | Am:  30.3% | EC:   121 | N:  9.7 | P:  4.9 | K: 13.3 (chuan 20/10/30: THAP) | pH: 6.0
+07:03:42.977 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:03:46.968 [SENSOR] Dat: BAC MAU  | ADC: 3407 (+-110.8) | Am:  35.1% | EC:   140 | N: 11.2 | P:  5.6 | K: 15.4 (chuan 20/10/30: THAP) | pH: 6.0
+07:03:46.978 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:03:50.968 [SENSOR] Dat: BAC MAU  | ADC: 3513 (+-111.3) | Am:  29.6% | EC:   118 | N:  9.5 | P:  4.7 | K: 13.0 (chuan 20/10/30: THAP) | pH: 6.0
+07:03:50.977 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:03:50.982 [CANH BAO] Dat van qua kho (29.6%) -> coi nhac lai 3 tieng
+07:03:54.967 [SENSOR] Dat: BAC MAU  | ADC: 3463 (+-91.2) | Am:  32.2% | EC:   129 | N: 10.3 | P:  5.1 | K: 14.2 (chuan 20/10/30: THAP) | pH: 6.0
+07:03:54.977 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:03:58.968 [SENSOR] Dat: BAC MAU  | ADC: 3429 (+-117.2) | Am:  33.9% | EC:   136 | N: 10.9 | P:  5.4 | K: 14.9 (chuan 20/10/30: THAP) | pH: 6.0
+07:03:58.977 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:04:02.967 [SENSOR] Dat: BAC MAU  | ADC: 3449 (+-116.4) | Am:  32.9% | EC:   132 | N: 10.5 | P:  5.3 | K: 14.5 (chuan 20/10/30: THAP) | pH: 6.0
+07:04:02.977 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:04:06.967 [SENSOR] Dat: BAC MAU  | ADC: 3412 (+-78.5) | Am:  34.8% | EC:   139 | N: 11.1 | P:  5.6 | K: 15.3 (chuan 20/10/30: THAP) | pH: 6.0
+07:04:06.977 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:04:10.967 [SENSOR] Dat: BAC MAU  | ADC: 3464 (+-86.7) | Am:  32.1% | EC:   129 | N: 10.3 | P:  5.1 | K: 14.1 (chuan 20/10/30: THAP) | pH: 6.0
+07:04:10.977 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:04:14.967 [SENSOR] Dat: BAC MAU  | ADC: 3471 (+-84.8) | Am:  31.8% | EC:   127 | N: 10.2 | P:  5.1 | K: 14.0 (chuan 20/10/30: THAP) | pH: 6.0
+07:04:14.976 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:04:18.967 [SENSOR] Dat: BAC MAU  | ADC: 3428 (+-66.9) | Am:  34.0% | EC:   136 | N: 10.9 | P:  5.4 | K: 15.0 (chuan 20/10/30: THAP) | pH: 6.0
+07:04:18.976 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:04:22.966 [SENSOR] Dat: BAC MAU  | ADC: 3487 (+-83.9) | Am:  30.9% | EC:   124 | N:  9.9 | P:  4.9 | K: 13.6 (chuan 20/10/30: THAP) | pH: 6.0
+07:04:22.976 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:04:22.981 [CANH BAO] Dat van qua kho (30.9%) -> coi nhac lai 3 tieng
+07:04:26.966 [SENSOR] Dat: BAC MAU  | ADC: 3479 (+-73.7) | Am:  31.4% | EC:   125 | N: 10.0 | P:  5.0 | K: 13.8 (chuan 20/10/30: THAP) | pH: 6.0
+07:04:26.975 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:04:30.967 [SENSOR] Dat: BAC MAU  | ADC: 3440 (+-109.4) | Am:  33.4% | EC:   133 | N: 10.7 | P:  5.3 | K: 14.7 (chuan 20/10/30: THAP) | pH: 6.0
+07:04:30.975 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:04:34.966 [SENSOR] Dat: BAC MAU  | ADC: 3497 (+-88.7) | Am:  30.4% | EC:   122 | N:  9.7 | P:  4.9 | K: 13.4 (chuan 20/10/30: THAP) | pH: 6.0
+07:04:34.975 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:04:38.965 [SENSOR] Dat: BAC MAU  | ADC: 3472 (+-65.1) | Am:  31.7% | EC:   127 | N: 10.1 | P:  5.1 | K: 14.0 (chuan 20/10/30: THAP) | pH: 6.0
+07:04:38.975 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:04:42.965 [SENSOR] Dat: BAC MAU  | ADC: 3464 (+-83.9) | Am:  32.1% | EC:   129 | N: 10.3 | P:  5.1 | K: 14.1 (chuan 20/10/30: THAP) | pH: 6.0
+07:04:42.975 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:04:46.965 [SENSOR] Dat: BAC MAU  | ADC: 3403 (+-132.3) | Am:  35.3% | EC:   141 | N: 11.3 | P:  5.6 | K: 15.5 (chuan 20/10/30: THAP) | pH: 6.0
+07:04:46.975 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:04:50.965 [SENSOR] Dat: BAC MAU  | ADC: 3493 (+-78.1) | Am:  30.6% | EC:   123 | N:  9.8 | P:  4.9 | K: 13.5 (chuan 20/10/30: THAP) | pH: 6.0
+07:04:50.974 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:04:54.965 [SENSOR] Dat: BAC MAU  | ADC: 3458 (+-116.4) | Am:  32.4% | EC:   130 | N: 10.4 | P:  5.2 | K: 14.3 (chuan 20/10/30: THAP) | pH: 6.0
+07:04:54.974 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:04:54.980 [CANH BAO] Dat van qua kho (32.4%) -> coi nhac lai 3 tieng
+07:04:58.965 [SENSOR] Dat: BAC MAU  | ADC: 3478 (+-88.8) | Am:  31.4% | EC:   126 | N: 10.0 | P:  5.0 | K: 13.8 (chuan 20/10/30: THAP) | pH: 6.0
+07:04:58.974 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:05:02.965 [SENSOR] Dat: BAC MAU  | ADC: 3402 (+-108.7) | Am:  35.3% | EC:   141 | N: 11.3 | P:  5.7 | K: 15.5 (chuan 20/10/30: THAP) | pH: 6.0
+07:05:02.975 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:05:06.964 [SENSOR] Dat: BAC MAU  | ADC: 3506 (+-75.4) | Am:  30.0% | EC:   120 | N:  9.6 | P:  4.8 | K: 13.2 (chuan 20/10/30: THAP) | pH: 6.0
+07:05:06.974 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:05:10.964 [SENSOR] Dat: BAC MAU  | ADC: 3480 (+-79.0) | Am:  31.3% | EC:   125 | N: 10.0 | P:  5.0 | K: 13.8 (chuan 20/10/30: THAP) | pH: 6.0
+07:05:10.974 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:05:14.964 [SENSOR] Dat: BAC MAU  | ADC: 3406 (+-117.8) | Am:  35.1% | EC:   141 | N: 11.2 | P:  5.6 | K: 15.5 (chuan 20/10/30: THAP) | pH: 6.0
+07:05:14.974 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:05:18.964 [SENSOR] Dat: BAC MAU  | ADC: 3479 (+-117.3) | Am:  31.4% | EC:   125 | N: 10.0 | P:  5.0 | K: 13.8 (chuan 20/10/30: THAP) | pH: 6.0
+07:05:18.973 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:05:22.964 [SENSOR] Dat: BAC MAU  | ADC: 3443 (+-82.4) | Am:  33.2% | EC:   133 | N: 10.6 | P:  5.3 | K: 14.6 (chuan 20/10/30: THAP) | pH: 6.0
+07:05:22.973 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:05:26.964 [SENSOR] Dat: BAC MAU  | ADC: 3459 (+-97.9) | Am:  32.4% | EC:   130 | N: 10.4 | P:  5.2 | K: 14.2 (chuan 20/10/30: THAP) | pH: 6.0
+07:05:26.973 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:05:26.978 [CANH BAO] Dat van qua kho (32.4%) -> coi nhac lai 3 tieng
+07:05:30.964 [SENSOR] Dat: BAC MAU  | ADC: 4075 (+-128.6) | Am:   0.5% | EC:     2 | N:  0.2 | P:  0.1 | K:  0.2 (chuan 20/10/30: THAP) | pH: 6.4
+07:05:30.973 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:05:34.963 [SENSOR] Dat: BAC MAU  | ADC: 4095 (+-95.6) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 20/10/30: THAP) | pH: 6.4
+07:05:34.972 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:05:38.963 [SENSOR] Dat: BAC MAU  | ADC: 4048 (+-70.6) | Am:   1.9% | EC:     8 | N:  0.6 | P:  0.3 | K:  0.8 (chuan 20/10/30: THAP) | pH: 6.4
+07:05:38.972 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:05:42.963 [SENSOR] Dat: BAC MAU  | ADC: 3920 (+-127.3) | Am:   8.5% | EC:    34 | N:  2.7 | P:  1.4 | K:  3.8 (chuan 20/10/30: THAP) | pH: 6.3
+07:05:42.972 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:05:46.962 [SENSOR] Dat: BAC MAU  | ADC: 3997 (+-55.9) | Am:   4.6% | EC:    18 | N:  1.5 | P:  0.7 | K:  2.0 (chuan 20/10/30: THAP) | pH: 6.3
+07:05:46.972 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:05:50.962 [SENSOR] Dat: BAC MAU  | ADC: 4095 (+-0.0) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 20/10/30: THAP) | pH: 6.4
+07:05:50.972 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:05:54.962 [SENSOR] Dat: BAC MAU  | ADC: 4095 (+-16.4) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 20/10/30: THAP) | pH: 6.4
+07:05:54.971 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:05:58.961 [SENSOR] Dat: BAC MAU  | ADC: 4095 (+-0.0) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 20/10/30: THAP) | pH: 6.4
+07:05:58.971 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:05:58.976 [CANH BAO] Dat van qua kho (0.0%) -> coi nhac lai 3 tieng
+07:06:02.961 ����������������������������������������������������������������95 (+-86.2) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 20/10/30: THAP) | pH: 6.4
+07:06:02.971 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:06:06.961 [SENSOR] Dat: BAC MAU  | ADC: 4095 (+-82.9) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 20/10/30: THAP) | pH: 6.4
+07:06:06.971 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:06:10.961 [SENSOR] Dat: BAC MAU  | ADC: 4095 (+-7.8) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 20/10/30: THAP) | pH: 6.4
+07:06:10.971 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:06:14.961 [SENSOR] Dat: BAC MAU  | ADC: 4095 (+-21.5) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 20/10/30: THAP) | pH: 6.4
+07:06:14.971 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:06:18.961 [SENSOR] Dat: BAC MAU  | ADC: 4095 (+-81.2) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 20/10/30: THAP) | pH: 6.4
+07:06:18.971 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:06:22.961 [SENSOR] Dat: BAC MAU  | ADC: 4095 (+-82.6) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 20/10/30: THAP) | pH: 6.4
+07:06:22.971 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:06:26.960 [SENSOR] Dat: BAC MAU  | ADC: 4095 (+-74.0) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 20/10/30: THAP) | pH: 6.4
+07:06:26.970 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:06:30.960 [SENSOR] Dat: BAC MAU  | ADC: 4095 (+-66.0) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 20/10/30: THAP) | pH: 6.4
+07:06:30.970 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:06:30.975 [CANH BAO] Dat van qua kho (0.0%) -> coi nhac lai 3 tieng
+07:06:34.960 [SENSOR] Dat: BAC MAU  | ADC: 4095 (+-6.8) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 20/10/30: THAP) | pH: 6.4
+07:06:34.969 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:06:38.960 [SENSOR] Dat: BAC MAU  | ADC: 4095 (+-0.0) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 20/10/30: THAP) | pH: 6.4
+07:06:38.969 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:06:42.960 [SENSOR] Dat: BAC MAU  | ADC: 4095 (+-0.0) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 20/10/30: THAP) | pH: 6.4
+07:06:42.969 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:06:46.960 [SENSOR] Dat: BAC MAU  | ADC: 4095 (+-2.6) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 20/10/30: THAP) | pH: 6.4
+07:06:46.970 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:06:50.960 [SENSOR] Dat: BAC MAU  | ADC: 4095 (+-36.6) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 20/10/30: THAP) | pH: 6.4
+07:06:50.970 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:06:54.959 [SENSOR] Dat: BAC MAU  | ADC: 4092 (+-77.1) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 20/10/30: THAP) | pH: 6.4
+07:06:54.969 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:06:58.959 [SENSOR] Dat: BAC MAU  | ADC: 4095 (+-67.4) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 20/10/30: THAP) | pH: 6.4
+07:06:58.969 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:07:02.959 [SENSOR] Dat: BAC MAU  | ADC: 4095 (+-49.0) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 20/10/30: THAP) | pH: 6.4
+07:07:02.968 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:07:02.974 [CANH BAO] Dat van qua kho (0.0%) -> coi nhac lai 3 tieng
+07:07:06.958 [SENSOR] Dat: BAC MAU  | ADC: 4095 (+-0.0) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 20/10/30: THAP) | pH: 6.4
+07:07:06.968 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:07:10.958 [SENSOR] Dat: BAC MAU  | ADC: 4095 (+-0.0) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 20/10/30: THAP) | pH: 6.4
+07:07:10.968 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:07:14.958 [SENSOR] Dat: BAC MAU  | ADC: 4095 (+-0.0) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 20/10/30: THAP) | pH: 6.4
+07:07:14.968 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:07:18.958 [SENSOR] Dat: BAC MAU  | ADC: 4095 (+-47.5) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 20/10/30: THAP) | pH: 6.4
+07:07:18.968 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:07:22.958 [SENSOR] Dat: BAC MAU  | ADC: 4095 (+-50.5) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 20/10/30: THAP) | pH: 6.4
+07:07:22.967 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:07:26.958 [SENSOR] Dat: BAC MAU  | ADC: 4095 (+-78.5) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 20/10/30: THAP) | pH: 6.4
+07:07:26.967 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:07:30.957 [SENSOR] Dat: BAC MAU  | ADC: 4095 (+-58.0) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 20/10/30: THAP) | pH: 6.4
+07:07:30.967 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:07:34.957 [SENSOR] Dat: BAC MAU  | ADC: 4095 (+-20.0) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 20/10/30: THAP) | pH: 6.4
+07:07:34.967 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:07:34.972 [CANH BAO] Dat van qua kho (0.0%) -> coi nhac lai 3 tieng
+07:07:38.957 [SENSOR] Dat: BAC MAU  | ADC: 4095 (+-3.2) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 20/10/30: THAP) | pH: 6.4
+07:07:38.966 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:07:42.957 [SENSOR] Dat: BAC MAU  | ADC: 4095 (+-13.7) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 20/10/30: THAP) | pH: 6.4
+07:07:42.967 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:07:46.957 [SENSOR] Dat: BAC MAU  | ADC: 4095 (+-7.0) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 20/10/30: THAP) | pH: 6.4
+07:07:46.967 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:07:50.957 [SENSOR] Dat: BAC MAU  | ADC: 4095 (+-95.7) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 20/10/30: THAP) | pH: 6.4
+07:07:50.966 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:07:54.956 [SENSOR] Dat: BAC MAU  | ADC: 4095 (+-44.1) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 20/10/30: THAP) | pH: 6.4
+07:07:54.966 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:07:58.956 [SENSOR] Dat: BAC MAU  | ADC: 4095 (+-0.0) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 20/10/30: THAP) | pH: 6.4
+07:07:58.965 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:08:02.956 [SENSOR] Dat: BAC MAU  | ADC: 4095 (+-55.7) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 20/10/30: THAP) | pH: 6.4
+07:08:02.966 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:08:06.956 [SENSOR] Dat: BAC MAU  | ADC: 4095 (+-0.0) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 20/10/30: THAP) | pH: 6.4
+07:08:06.966 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:08:06.970 [CANH BAO] Dat van qua kho (0.0%) -> coi nhac lai 3 tieng
+07:08:10.956 [SENSOR] Dat: BAC MAU  | ADC: 4095 (+-41.8) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 20/10/30: THAP) | pH: 6.4
+07:08:10.966 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:08:14.956 [SENSOR] Dat: BAC MAU  | ADC: 4095 (+-25.0) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 20/10/30: THAP) | pH: 6.4
+07:08:14.965 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:08:18.956 [SENSOR] Dat: BAC MAU  | ADC: 4095 (+-2.8) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 20/10/30: THAP) | pH: 6.4
+07:08:18.965 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:08:22.956 [SENSOR] Dat: BAC MAU  | ADC: 4082 (+-50.0) | Am:   0.2% | EC:     1 | N:  0.0 | P:  0.0 | K:  0.1 (chuan 20/10/30: THAP) | pH: 6.4
+07:08:22.965 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:08:26.955 [SENSOR] Dat: BAC MAU  | ADC: 4094 (+-132.2) | Am:   0.0% | EC:     0 | N:  0.0 | P:  0.0 | K:  0.0 (chuan 20/10/30: THAP) | pH: 6.4
+07:08:26.965 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
+07:08:30.955 [SENSOR] Dat: BAC MAU  | ADC: 4064 (+-127.3) | Am:   1.1% | EC:     4 | N:  0.3 | P:  0.2 | K:  0.5 (chuan 20/10/30: THAP) | pH: 6.4
+07:08:30.965 => Da gui MQTT thanh cong len topic: soil_station/1/telemetry
